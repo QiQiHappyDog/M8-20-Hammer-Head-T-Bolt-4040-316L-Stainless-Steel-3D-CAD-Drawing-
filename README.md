@@ -41,23 +41,3 @@ Open-source 3D CAD model and 2D engineering drawing for an **M8×20 Hammer Head 
 ## Disclaimer
 
 This model is an independent open-source CAD recreation intended for layout, fit-check, and assembly design reference only. Only the modeled dimensions are guaranteed; actual commercial dimensions, thread classes, and material certifications vary by manufacturer.
-```[cite: 7, 8]
-
----
-
-### 2. GrabCAD Description (Ready to Copy)
-
-```text
-Open-source 3D CAD model and 2D engineering drawing for an M8x20 (4040) Hammer Head T-Bolt (316L Stainless Steel reference) with an alignment slot on the tip, modeled in SOLIDWORKS 2025 with STEP, drawing, and render files included.
-
-Dimensions per 2D detail drawing:
-- Thread / Radius: M8 (R4.00 mm)
-- Hammer Head Width: 7.90 mm
-- Hammer Head Length: 17.80 mm
-- Hammer Head Height: 5.50 mm
-- Neck Height: 2.75 mm
-- Thread Length: 20.00 mm
-
-IMPORTANT NOTICE:
-Only the physical dimensions shown in the CAD model and 2D drawing are fixed to this model. Because T-bolt dimensions and T-slot tolerances vary across industrial suppliers and extrusion profiles, please verify slot depth, head clearance, and thread fit against your chosen manufacturer's catalog before fabrication or procurement.
-```[cite: 7, 8, 9]
